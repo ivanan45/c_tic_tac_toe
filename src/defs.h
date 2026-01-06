@@ -1,0 +1,10 @@
+#ifndef DEFS_H_
+#define DEFS_H_
+
+#define SCREEN_WIDTH 800
+#define SCREEN_HEIGHT 800
+#define FIELD_SIZE 3
+#define CELL_WIDTH (SCREEN_WIDTH / FIELD_SIZE)
+#define CELL_HEIGHT (SCREEN_HEIGHT / FIELD_SIZE)
+
+#endif // DEFS_H_
